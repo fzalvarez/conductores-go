@@ -1,0 +1,12 @@
+﻿bin/
+dist/
+.tmp/
+.idea/
+.vscode/
+*.log
+
+# Go
+*.exe
+*.test
+*.out
+vendor/
